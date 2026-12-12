@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 180">
+  <g id="flow">
+    <rect id="start" x="20" y="36" width="160" height="72" rx="10" fill="#126e68"/>
+    <text x="100" y="80" text-anchor="middle" fill="white">Start</text>
+    <g id="next">
+      <path d="M180 72H286" stroke="#126e68" stroke-width="3"/>
+      <circle id="end" cx="322" cy="72" r="36" fill="#e4ae47"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "name": "svg-outline",
+  "displayName": "SVG Outline & Badges",
+  "description": "Mark SVG files in Explorer and navigate their elements in the native Outline view.",
+  "version": "0.1.0",
+  "private": true,
+  "publisher": "Nozomi-Kitauji",
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit",
+    "vscode:prepublish": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/vscode": "1.105.0",
+    "typescript": "~5.9.3",
+    "vitest": "^3.2.6"
+  },
+  "main": "./dist/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ]
+}

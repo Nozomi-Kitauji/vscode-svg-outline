@@ -1,0 +1,1 @@
+Only the SVG file should have a [] badge.
