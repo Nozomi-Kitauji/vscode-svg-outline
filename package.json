@@ -15,7 +15,8 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "check": "tsc --noEmit && vitest run --passWithNoTests=false",
-    "vscode:prepublish": "npm run build"
+    "vscode:prepublish": "npm run build",
+    "test:host": "npm run build && node test/run-host.mjs"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
